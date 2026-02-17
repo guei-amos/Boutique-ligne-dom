@@ -1,0 +1,42 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  border: none;
+  list-style-type: none;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+}
+
+nav li {
+  font-size: 0.7rem;
+  margin-bottom: 0.5rem;
+}
+
+nav li:hover{
+    color: orange;
+    cursor: pointer;
+}
+
+div{
+    display: flex;
+    gap: 6rem;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+}
+
+input{
+
+    border: 1px solid black;
+}
